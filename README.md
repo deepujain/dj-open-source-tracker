@@ -6,7 +6,7 @@ Testing, Shepherd and Learn.
 
 ## Dashboard
 
-![Warp Speed dashboard, 1 month view: 102 pull requests opened and 52 landed](assets/warp-speed-dashboard-month.png)
+![Warp Speed dashboard](assets/warp-speed-dashboard.png)
 
 ## Warp Speed-Assisted Contributions
 
