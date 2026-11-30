@@ -4,6 +4,14 @@ Warp Speed is a team of AI agents that carries open-source work from an open
 issue to a merged pull request: Triage, Research, Build, Review, Repair,
 Testing, Shepherd and Learn.
 
+## Dashboard: One Month
+
+The **1 month** view shows the last 30 days, October 30–November 29, 2026:
+102 pull requests opened and 52 landed. The dashboard reflects its tracked
+projects at capture time; the tables below report all-time contributions.
+
+![Warp Speed dashboard, 1 month view: 102 pull requests opened and 52 landed](assets/warp-speed-dashboard-month.png)
+
 ## Warp Speed-Assisted Contributions
 
 These contributions were assisted by Warp Speed.
@@ -70,14 +78,6 @@ These contributions were not assisted by Warp Speed.
 | <a href="https://github.com/apache/zeppelin"><img src="https://zeppelin.apache.org/assets/themes/zeppelin/img/zepLogo.png" alt="Apache Zeppelin logo" height="18"></a> <a href="https://github.com/apache/zeppelin">Apache Zeppelin</a> | [6](https://github.com/apache/zeppelin/pulls/deepujain) | 0 | 0 | 0.0% |
 | <a href="https://github.com/NICTA/scoobi"><img src="https://avatars.githubusercontent.com/u/1151968?v=4" alt="Scoobi logo" height="18"></a> <a href="https://github.com/NICTA/scoobi">Scoobi</a> | [2](https://github.com/NICTA/scoobi/pulls/deepujain) | 0 | 0 | 0.0% |
 | **Total Contributions** | **15** | **1** | **6** | **40.0%** |
-
-## Dashboard: One Month
-
-The **1 month** view shows the last 30 days, October 30–November 29, 2026:
-102 pull requests opened and 52 landed. The dashboard reflects its tracked
-projects at capture time; the tables above report all-time contributions.
-
-![Warp Speed dashboard, 1 month view: 102 pull requests opened and 52 landed](assets/warp-speed-dashboard-month.png)
 
 ## Reusable Skill
 
