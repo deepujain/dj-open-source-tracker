@@ -12,7 +12,7 @@ Testing, Shepherd and Learn.
 
 These contributions were assisted by Warp Speed.
 
-GitHub counts verified December 2, 2026. Totals below cover this table;
+GitHub counts verified December 3, 2026. Totals below cover this table;
 bootstrapping and non-Warp Speed contributions are listed separately.
 
 | Project | Contributions | Open | Merged | Merged % |
@@ -30,6 +30,7 @@ bootstrapping and non-Warp Speed contributions are listed separately.
 | <a href="https://github.com/Leaflet/Leaflet"><img src="https://avatars.githubusercontent.com/u/2854298?v=4" alt="Leaflet logo" height="18"></a> <a href="https://github.com/Leaflet/Leaflet">Leaflet</a> | [6](https://github.com/Leaflet/Leaflet/pulls/deepujain) | 0 | 1 | 16.7% |
 | <a href="https://github.com/NVIDIA/NemoClaw"><img src="https://raw.githubusercontent.com/NVIDIA/NemoClaw/main/fern/assets/NVIDIA_symbol.svg" alt="NemoClaw logo" height="18"></a> <a href="https://github.com/NVIDIA/NemoClaw">NemoClaw</a> | [243](https://github.com/NVIDIA/NemoClaw/pulls/deepujain) | 6 | 164 | 67.5% |
 | <a href="https://github.com/NVIDIA/NeMo-Agent-Toolkit"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA/NeMo-Agent-Toolkit">NVIDIA NeMo Agent Toolkit</a> | [3](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pulls/deepujain) | 0 | 2 | 66.7% |
+| <a href="https://github.com/lefttosolve2/open-math-agents"><img src="https://avatars.githubusercontent.com/u/362255496?v=4" alt="Open Math Agents logo" height="18"></a> <a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents</a> | [3](https://github.com/lefttosolve2/open-math-agents/pulls/deepujain) | 0 | 3 | 100.0% |
 | <a href="https://github.com/openclaw/openclaw"><img src="https://raw.githubusercontent.com/openclaw/openclaw/main/ui/public/favicon.svg" alt="OpenClaw logo" height="18"></a> <a href="https://github.com/openclaw/openclaw">OpenClaw</a> | [42](https://github.com/openclaw/openclaw/pulls/deepujain) | 4 | 11 | 26.2% |
 | <a href="https://github.com/pytorch/pytorch"><img src="https://raw.githubusercontent.com/pytorch/pytorch/main/docs/source/_static/img/pytorch-logo-flame.svg" alt="PyTorch logo" height="18"></a> <a href="https://github.com/pytorch/pytorch">PyTorch</a> | [42](https://github.com/pytorch/pytorch/pulls/deepujain) | 18 | 7 | 16.7% |
 | <a href="https://rea.tools"><img src="https://avatars.githubusercontent.com/u/76467478?v=4" alt="REA logo" height="18"></a> <a href="https://github.com/morluto/rea">REA</a> | [9](https://github.com/morluto/rea/pulls/deepujain) | 3 | 4 | 44.4% |
@@ -37,11 +38,14 @@ bootstrapping and non-Warp Speed contributions are listed separately.
 | <a href="https://github.com/NVIDIA/SkillSpector"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a> | [31](https://github.com/NVIDIA/SkillSpector/pulls/deepujain) | 0 | 29 | 93.5% |
 | <a href="https://github.com/NVIDIA-NeMo/Switchyard"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA-NeMo/Switchyard">Switchyard</a> | [13](https://github.com/NVIDIA-NeMo/Switchyard/pulls/deepujain) | 2 | 6 | 46.2% |
 | <a href="https://github.com/meridianlabs-ai/ts-mono"><img src="https://avatars.githubusercontent.com/u/196480008?v=4" alt="Meridian Labs logo" height="18"></a> <a href="https://github.com/meridianlabs-ai/ts-mono">ts-mono</a> | [20](https://github.com/meridianlabs-ai/ts-mono/pulls/deepujain) | 0 | 16 | 80.0% |
-| **Total Contributions** | **579** | **43** | **325** | **56.1%** |
+| **Total Contributions** | **582** | **43** | **328** | **56.4%** |
 
-**Total Contributions:** 579
+**Total Contributions:** 582
 
-**Success Rate:** 56.1% merged (325 of 579)
+**Success Rate:** 56.4% merged (328 of 582)
+
+**Across all tracked projects:** 336 merged, these 328 plus 8 earlier
+nvidiagpubeat merges listed under Non-Warp Speed Contributions.
 
 ## Bootstrapping Projects
 
