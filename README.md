@@ -44,6 +44,11 @@ bootstrapping and non-Warp Speed contributions are listed separately.
 
 **Success Rate:** 56.4% merged (328 of 582)
 
+A PR closed without merging is not necessarily rejected work. Common reasons:
+another PR landed the same fix first, a maintainer folded the change into a
+larger PR, the issue was resolved upstream or marked not planned, the project
+changed direction, or the PR was split into smaller PRs that merged instead.
+
 **Across all tracked projects:** 336 merged, these 328 plus 8 earlier
 nvidiagpubeat merges listed under Non-Warp Speed Contributions.
 
