@@ -30,6 +30,7 @@ bootstrapping and non-Warp Speed contributions are listed separately.
 | <a href="https://github.com/Leaflet/Leaflet"><img src="https://avatars.githubusercontent.com/u/2854298?v=4" alt="Leaflet logo" height="18"></a> <a href="https://github.com/Leaflet/Leaflet">Leaflet</a> | [6](https://github.com/Leaflet/Leaflet/pulls/deepujain) | 0 | 1 | 16.7% |
 | <a href="https://github.com/NVIDIA/NemoClaw"><img src="https://raw.githubusercontent.com/NVIDIA/NemoClaw/main/fern/assets/NVIDIA_symbol.svg" alt="NemoClaw logo" height="18"></a> <a href="https://github.com/NVIDIA/NemoClaw">NemoClaw</a> | [243](https://github.com/NVIDIA/NemoClaw/pulls/deepujain) | 6 | 164 | 67.5% |
 | <a href="https://github.com/NVIDIA/NeMo-Agent-Toolkit"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA/NeMo-Agent-Toolkit">NVIDIA NeMo Agent Toolkit</a> | [3](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pulls/deepujain) | 0 | 2 | 66.7% |
+| <a href="https://github.com/eBay/nvidiagpubeat"><img src="https://avatars.githubusercontent.com/u/3639281?v=4" alt="eBay Open Source logo" height="18"></a> <a href="https://github.com/eBay/nvidiagpubeat">nvidiagpubeat</a> | [14](https://github.com/eBay/nvidiagpubeat/pulls/deepujain) | 5 | 8 | 57.1% |
 | <a href="https://github.com/lefttosolve2/open-math-agents"><img src="https://avatars.githubusercontent.com/u/362255496?v=4" alt="Open Math Agents logo" height="18"></a> <a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents</a> | [3](https://github.com/lefttosolve2/open-math-agents/pulls/deepujain) | 0 | 3 | 100.0% |
 | <a href="https://github.com/openclaw/openclaw"><img src="https://raw.githubusercontent.com/openclaw/openclaw/main/ui/public/favicon.svg" alt="OpenClaw logo" height="18"></a> <a href="https://github.com/openclaw/openclaw">OpenClaw</a> | [42](https://github.com/openclaw/openclaw/pulls/deepujain) | 4 | 11 | 26.2% |
 | <a href="https://github.com/pytorch/pytorch"><img src="https://raw.githubusercontent.com/pytorch/pytorch/main/docs/source/_static/img/pytorch-logo-flame.svg" alt="PyTorch logo" height="18"></a> <a href="https://github.com/pytorch/pytorch">PyTorch</a> | [42](https://github.com/pytorch/pytorch/pulls/deepujain) | 18 | 7 | 16.7% |
@@ -38,20 +39,16 @@ bootstrapping and non-Warp Speed contributions are listed separately.
 | <a href="https://github.com/NVIDIA/SkillSpector"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a> | [31](https://github.com/NVIDIA/SkillSpector/pulls/deepujain) | 0 | 29 | 93.5% |
 | <a href="https://github.com/NVIDIA-NeMo/Switchyard"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA-NeMo/Switchyard">Switchyard</a> | [13](https://github.com/NVIDIA-NeMo/Switchyard/pulls/deepujain) | 2 | 6 | 46.2% |
 | <a href="https://github.com/meridianlabs-ai/ts-mono"><img src="https://avatars.githubusercontent.com/u/196480008?v=4" alt="Meridian Labs logo" height="18"></a> <a href="https://github.com/meridianlabs-ai/ts-mono">ts-mono</a> | [20](https://github.com/meridianlabs-ai/ts-mono/pulls/deepujain) | 0 | 16 | 80.0% |
-| **Total Contributions** | **582** | **43** | **328** | **56.4%** |
+| **Total Contributions** | **596** | **48** | **336** | **56.4%** |
 
-**Total Contributions:** 582
+**Total Contributions:** 596
 
-**Success Rate:** 56.4% merged (328 of 582)
+**Success Rate:** 56.4% merged (336 of 596)
 
 A PR closed without merging is not necessarily rejected work. Common reasons:
 another PR landed the same fix first, a maintainer folded the change into a
 larger PR, the issue was resolved upstream or marked not planned, the project
 changed direction, or the PR was split into smaller PRs that merged instead.
-
-**Across all tracked projects:** 336 merged, these 328 plus 8 earlier
-nvidiagpubeat merges listed under Non-Warp Speed Contributions.
-
 ## Bootstrapping Projects
 
 These projects are in their initial contribution phase and do not yet have a
@@ -78,7 +75,6 @@ These contributions were not assisted by Warp Speed.
 | <a href="https://github.com/apache/druid"><img src="https://apache.org/logos/res/druid/default.png" alt="Apache Druid logo" height="18"></a> <a href="https://github.com/apache/druid">Apache Druid</a> | [1](https://github.com/apache/druid/pulls/deepujain) | 0 | 1 | 100.0% |
 | <a href="https://github.com/elastic/beats"><img src="https://avatars.githubusercontent.com/u/6764390?v=4" alt="Elastic logo" height="18"></a> <a href="https://github.com/elastic/beats">Elastic Beats</a> | [2](https://github.com/elastic/beats/pulls/deepujain) | 0 | 2 | 100.0% |
 | <a href="https://github.com/eBay/oink"><img src="https://avatars.githubusercontent.com/u/3639281?v=4" alt="eBay Open Source logo" height="18"></a> <a href="https://github.com/eBay/oink">eBay Oink</a> | [1](https://github.com/eBay/oink/pulls/deepujain) | 0 | 1 | 100.0% |
-| <a href="https://github.com/eBay/nvidiagpubeat"><img src="https://avatars.githubusercontent.com/u/3639281?v=4" alt="eBay Open Source logo" height="18"></a> <a href="https://github.com/eBay/nvidiagpubeat">nvidiagpubeat</a> | Creator and maintainer | — | — | — |
 | <a href="https://github.com/apache/pig"><img src="https://apache.org/logos/res/pig/default.png" alt="Apache Pig logo" height="18"></a> <a href="https://github.com/apache/pig">Apache Pig</a> | [2](https://issues.apache.org/jira/issues/?jql=key%20in%20(PIG-1885%2C%20PIG-671)) | 0 | 2 | 100.0% |
 | <a href="https://github.com/apache/zeppelin"><img src="https://zeppelin.apache.org/assets/themes/zeppelin/img/zepLogo.png" alt="Apache Zeppelin logo" height="18"></a> <a href="https://github.com/apache/zeppelin">Apache Zeppelin</a> | [6](https://github.com/apache/zeppelin/pulls/deepujain) | 0 | 0 | 0.0% |
 | <a href="https://github.com/NICTA/scoobi"><img src="https://avatars.githubusercontent.com/u/1151968?v=4" alt="Scoobi logo" height="18"></a> <a href="https://github.com/NICTA/scoobi">Scoobi</a> | [2](https://github.com/NICTA/scoobi/pulls/deepujain) | 0 | 0 | 0.0% |
