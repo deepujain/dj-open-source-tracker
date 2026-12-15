@@ -1,4 +1,4 @@
-# Warp Speed
+# ![Warp Speed Software Factory](assets/warp-speed-title.png)
 
 Warp Speed is a software factory that uses AI agents to take open-source
 contributions from issue to merge.
