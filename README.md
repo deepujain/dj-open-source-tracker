@@ -1,19 +1,23 @@
-# Starfighter
+# Warp Speed
 
-Starfighter is a team of AI agents that carries open-source work from an open
-issue to a merged pull request: Triage, Research, Build, Review, Repair,
-Testing, Shepherd and Learn.
+Warp Speed is a software factory that uses AI agents to take open-source
+contributions from issue to merge.
+
+Triage and Research identify issues and scope the work. Build implements the
+change, Review checks the code, and Testing compares behavior before and after.
+Shepherd monitors CI and reviewer feedback, then starts Repair when needed.
+Learn uses the results to improve future contributions.
 
 ## Dashboard
 
-![Starfighter dashboard](assets/starfighter-dashboard.png)
+![Warp Speed dashboard showing open and merged pull requests by project](assets/warp-speed-dashboard.png)
 
-## Starfighter-Assisted Contributions
+*Dashboard preview using the December 7, 2026 contribution counts.*
 
-These contributions were assisted by Starfighter.
+## Contributions with Warp Speed
 
-GitHub counts verified December 7, 2026. Totals below cover this table;
-bootstrapping and non-Starfighter contributions are listed separately.
+GitHub counts verified December 7, 2026. The totals cover this table only.
+Bootstrapping projects and contributions made without Warp Speed appear below.
 
 | Project | Contributions | Open | Merged | Merged % |
 |--------------|---------------|------|--------|----------|
@@ -66,9 +70,7 @@ merged contribution.
 | <a href="https://github.com/pydantic/pydantic-ai"><img src="https://avatars.githubusercontent.com/u/110818415?v=4" alt="Pydantic logo" height="18"></a> <a href="https://github.com/pydantic/pydantic-ai">Pydantic AI</a> | [3](https://github.com/pydantic/pydantic-ai/pulls/deepujain) | 0 | 0 |
 | <a href="https://www.schedmd.com/"><img src="https://raw.githubusercontent.com/SchedMD/slurm/master/doc/html/slurm_logo.png" alt="Slurm logo" height="18"></a> <a href="https://www.schedmd.com/">Slurm</a> | [3](https://support.schedmd.com/buglist.cgi?email3=deepujain%40gmail.com&emaillongdesc3=1&emailtype3=substring&list_id=418332&product=Slurm&query_format=advanced&resolution=---) | 3 | 0 |
 
-## Non-Starfighter Contributions
-
-These contributions were not assisted by Starfighter.
+## Contributions without Warp Speed
 
 | Project | Contributions | Open | Merged | Merged % |
 |--------------|---------------|------|--------|----------|
