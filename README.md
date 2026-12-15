@@ -10,9 +10,9 @@ Learn uses the results to improve future contributions.
 
 ## Dashboard
 
-![Warp Speed dashboard showing open and merged pull requests by project](assets/warp-speed-dashboard.png?v=20261214)
+![Warp Speed dashboard showing 13 agents running, overnight PR activity and repairs by project](assets/warp-speed-dashboard.png?v=cf7e54f1)
 
-*Warp Speed dashboard with public GitHub data from December 14, 2026.*
+*Overnight activity in Warp Speed, captured December 14, 2026.*
 
 ## Contributions with Warp Speed
 
