@@ -10,7 +10,7 @@ Learn uses the results to improve future contributions.
 
 ## Dashboard
 
-![Warp Speed dashboard showing 13 agents running, overnight PR activity and repairs by project](assets/warp-speed-dashboard.png?v=cf7e54f1)
+![Warp Speed dashboard showing 13 agents running, overnight PR activity and repairs by project](assets/warp-speed-dashboard.png?v=fe4089e3)
 
 *Overnight activity in Warp Speed, captured December 14, 2026.*
 
