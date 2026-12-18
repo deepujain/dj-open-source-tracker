@@ -3,28 +3,30 @@
 Warp Speed is a software factory that uses AI agents to take open-source
 contributions from issue to merge.
 
-Triage and Research identify issues and scope the work. Build implements the
-change, Review checks the code, and Testing compares behavior before and after.
-Shepherd monitors CI and reviewer feedback, then starts Repair when needed.
-Learn uses the results to improve future contributions.
+Triage and Research find issues and scope the work. Build implements the change,
+Review checks the code, and Testing compares behavior before and after.
+Shepherd monitors CI and reviewer feedback and starts Repair when needed.
+Recursive self-improvement (RSI) uses those outcomes to improve future runs.
 
 ## Dashboard
 
-![Warp Speed dashboard showing 13 agents running, overnight PR activity and repairs by project](assets/warp-speed-dashboard.png?v=fe4089e3)
+![Warp Speed dashboard in Monitor Only mode showing 75 open PRs, 358 total merges and 50 merges in the past month](assets/warp-speed-dashboard.png?v=faec9e45)
 
-*Overnight activity in Warp Speed, captured December 14, 2026.*
+*December 18, 2026. The dashboard shows 358 merges across the projects it tracks.
+The tables below also include [two Brev CLI merges](https://github.com/brevdev/brev-cli/pulls?q=is%3Apr+author%3Adeepujain+is%3Amerged).*
 
 ## Contributions with Warp Speed
 
-As of December 17, 2026, **358 of 639 contributions (56.0%)** have landed across
-24 projects. This table covers projects with at least one merge.
+As of December 18, 2026, **360 contributions have landed across 25 projects**.
+Across both Warp Speed tables, 75 GitHub PRs are open.
 
 | Project | Contributions | Open | Merged | Merged % |
-|--------------|---------------|------|--------|----------|
+| --- | ---: | ---: | ---: | ---: |
 | <a href="https://github.com/apache/airflow"><img src="https://apache.org/logos/res/airflow/default.png" alt="Apache Airflow logo" height="18"></a> <a href="https://github.com/apache/airflow">Apache Airflow</a> | [42](https://github.com/apache/airflow/pulls/deepujain) | 4 | 15 | 35.7% |
 | <a href="https://github.com/apache/hadoop"><img src="https://apache.org/logos/res/hadoop/hadoop.png" alt="Apache Hadoop logo" height="18"></a> <a href="https://github.com/apache/hadoop">Apache Hadoop</a> | [15](https://github.com/apache/hadoop/pulls/deepujain) | 2 | 6 | 40.0% |
+| <a href="https://github.com/apache/iceberg"><img src="https://apache.org/logos/res/iceberg/default.png" alt="Apache Iceberg logo" height="18"></a> <a href="https://github.com/apache/iceberg">Apache Iceberg</a> | [5](https://github.com/apache/iceberg/pulls/deepujain) | 4 | 1 | 20.0% |
 | <a href="https://github.com/apache/spark"><img src="https://apache.org/logos/res/spark/spark.png" alt="Apache Spark logo" height="18"></a> <a href="https://github.com/apache/spark">Apache Spark</a> | [7](https://github.com/apache/spark/pulls/deepujain) | 0 | 4 | 57.1% |
-| <a href="https://github.com/apache/superset"><img src="https://apache.org/logos/res/superset/default.png" alt="Apache Superset logo" height="18"></a> <a href="https://github.com/apache/superset">Apache Superset</a> | [13](https://github.com/apache/superset/pulls/deepujain) | 0 | 13 | 100.0% |
+| <a href="https://github.com/apache/superset"><img src="https://apache.org/logos/res/superset/default.png" alt="Apache Superset logo" height="18"></a> <a href="https://github.com/apache/superset">Apache Superset</a> | [16](https://github.com/apache/superset/pulls/deepujain) | 3 | 13 | 81.3% |
 | <a href="https://github.com/brevdev/brev-cli"><img src="https://avatars.githubusercontent.com/u/70683657?v=4" alt="Brev logo" height="18"></a> <a href="https://github.com/brevdev/brev-cli">Brev CLI</a> | [2](https://github.com/brevdev/brev-cli/pulls/deepujain) | 0 | 2 | 100.0% |
 | <a href="https://github.com/openclaw/clawhub"><img src="https://raw.githubusercontent.com/openclaw/clawhub/main/public/logo192.png" alt="ClawHub logo" height="18"></a> <a href="https://github.com/openclaw/clawhub">ClawHub</a> | [26](https://github.com/openclaw/clawhub/pulls/deepujain) | 0 | 13 | 50.0% |
 | <a href="https://github.com/kubernetes-sigs/gateway-api"><img src="https://avatars.githubusercontent.com/u/36015203?v=4" alt="Kubernetes SIGs logo" height="18"></a> <a href="https://github.com/kubernetes-sigs/gateway-api">Gateway API</a> | [2](https://github.com/kubernetes-sigs/gateway-api/pulls/deepujain) | 1 | 1 | 50.0% |
@@ -39,22 +41,20 @@ As of December 17, 2026, **358 of 639 contributions (56.0%)** have landed across
 | <a href="https://github.com/lefttosolve2/open-math-agents"><img src="https://avatars.githubusercontent.com/u/362255496?v=4" alt="Open Math Agents logo" height="18"></a> <a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents</a> | [3](https://github.com/lefttosolve2/open-math-agents/pulls/deepujain) | 0 | 3 | 100.0% |
 | <a href="https://github.com/openclaw/openclaw"><img src="https://raw.githubusercontent.com/openclaw/openclaw/main/ui/public/favicon.svg" alt="OpenClaw logo" height="18"></a> <a href="https://github.com/openclaw/openclaw">OpenClaw</a> | [45](https://github.com/openclaw/openclaw/pulls/deepujain) | 5 | 12 | 26.7% |
 | <a href="https://github.com/storytold/photocraft"><img src="https://avatars.githubusercontent.com/u/76897702?v=4" alt="PhotoCraft logo" height="18"></a> <a href="https://github.com/storytold/photocraft">PhotoCraft</a> | [5](https://github.com/storytold/photocraft/pulls/deepujain) | 0 | 4 | 80.0% |
-| <a href="https://github.com/pytorch/pytorch"><img src="https://raw.githubusercontent.com/pytorch/pytorch/main/docs/source/_static/img/pytorch-logo-flame.svg" alt="PyTorch logo" height="18"></a> <a href="https://github.com/pytorch/pytorch">PyTorch</a> | [42](https://github.com/pytorch/pytorch/pulls/deepujain) | 13 | 12 | 28.6% |
+| <a href="https://github.com/pytorch/pytorch"><img src="https://raw.githubusercontent.com/pytorch/pytorch/main/docs/source/_static/img/pytorch-logo-flame.svg" alt="PyTorch logo" height="18"></a> <a href="https://github.com/pytorch/pytorch">PyTorch</a> | [42](https://github.com/pytorch/pytorch/pulls/deepujain) | 12 | 13 | 31.0% |
 | <a href="https://rea.tools"><img src="https://avatars.githubusercontent.com/u/76467478?v=4" alt="REA logo" height="18"></a> <a href="https://github.com/morluto/rea">REA</a> | [12](https://github.com/morluto/rea/pulls/deepujain) | 4 | 4 | 33.3% |
 | <a href="https://github.com/NVIDIA/SkillEvaluator"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA/SkillEvaluator">SkillEvaluator</a> | [7](https://github.com/NVIDIA/SkillEvaluator/pulls/deepujain) | 0 | 7 | 100.0% |
 | <a href="https://github.com/NVIDIA/SkillSpector"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a> | [36](https://github.com/NVIDIA/SkillSpector/pulls/deepujain) | 4 | 30 | 83.3% |
 | <a href="https://github.com/NVIDIA-NeMo/Switchyard"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA-NeMo/Switchyard">Switchyard</a> | [15](https://github.com/NVIDIA-NeMo/Switchyard/pulls/deepujain) | 4 | 6 | 40.0% |
 | <a href="https://github.com/meridianlabs-ai/ts-mono"><img src="https://avatars.githubusercontent.com/u/196480008?v=4" alt="Meridian Labs logo" height="18"></a> <a href="https://github.com/meridianlabs-ai/ts-mono">ts-mono</a> | [20](https://github.com/meridianlabs-ai/ts-mono/pulls/deepujain) | 0 | 16 | 80.0% |
-| **Total Contributions** | **639** | **54** | **358** | **56.0%** |
+| **Total Contributions** | **647** | **60** | **360** | **55.6%** |
 
-Of the 358 landed contributions, GitHub records 341 as merged PRs.
-The other 17 include 12 PyTorch PRs confirmed by a `Merged` label or a
-[closing commit on the target branch](https://github.com/pytorch/pytorch/pull/205018),
-four merges confirmed by Spark maintainers and
+GitHub records 342 merged PRs. The other 18 landed through project-specific
+workflows, including 13 PyTorch PRs with the
+[`Merged` label](https://github.com/pytorch/pytorch/pulls?q=is%3Apr+author%3Adeepujain+is%3Aclosed+label%3AMerged),
+four [Apache Spark merges](https://github.com/apache/spark/pulls/deepujain)
+confirmed by maintainers and
 [one Hermes Agent cherry-pick](https://github.com/NousResearch/hermes-agent/pull/67971).
-
-A PR may close when another fix lands first, the project changes direction
-or a maintainer splits the work into smaller PRs.
 
 ## Bootstrapping Projects
 
@@ -62,7 +62,6 @@ These projects have yet to land their first Warp Speed contribution.
 
 | Project | Contributions | Open | Merged |
 | --- | ---: | ---: | ---: |
-| <a href="https://github.com/apache/iceberg"><img src="https://apache.org/logos/res/iceberg/default.png" alt="Apache Iceberg logo" height="18"></a> <a href="https://github.com/apache/iceberg">Apache Iceberg</a> | [5](https://github.com/apache/iceberg/pulls/deepujain) | 5 | 0 |
 | <a href="https://github.com/NVIDIA-AI-Blueprints/deep-researcher-agent"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA-AI-Blueprints/deep-researcher-agent">Deep Researcher Agent (AIQ)</a> | [3](https://github.com/NVIDIA-AI-Blueprints/deep-researcher-agent/pulls/deepujain) | 1 | 0 |
 | <a href="https://github.com/kubernetes/kubernetes"><img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.png" alt="Kubernetes logo" height="18"></a> <a href="https://github.com/kubernetes/kubernetes">Kubernetes</a> | [3](https://github.com/kubernetes/kubernetes/pulls/deepujain) | 2 | 0 |
 | <a href="https://github.com/BerriAI/litellm"><img src="https://avatars.githubusercontent.com/u/121462774?v=4" alt="LiteLLM logo" height="18"></a> <a href="https://github.com/BerriAI/litellm">LiteLLM</a> | [6](https://github.com/BerriAI/litellm/pulls/deepujain) | 5 | 0 |
@@ -70,14 +69,15 @@ These projects have yet to land their first Warp Speed contribution.
 | <a href="https://github.com/ai-openshell/openshell"><img src="https://raw.githubusercontent.com/ai-openshell/openshell/main/docs/brand/assets/favicon.svg" alt="OpenShell logo" height="18"></a> <a href="https://github.com/ai-openshell/openshell">OpenShell</a> | [6](https://github.com/ai-openshell/openshell/pulls/deepujain) | 5 | 0 |
 | <a href="https://github.com/pydantic/pydantic-ai"><img src="https://avatars.githubusercontent.com/u/110818415?v=4" alt="Pydantic logo" height="18"></a> <a href="https://github.com/pydantic/pydantic-ai">Pydantic AI</a> | [3](https://github.com/pydantic/pydantic-ai/pulls/deepujain) | 0 | 0 |
 | <a href="https://www.schedmd.com/"><img src="https://raw.githubusercontent.com/SchedMD/slurm/master/doc/html/slurm_logo.png" alt="Slurm logo" height="18"></a> <a href="https://www.schedmd.com/">Slurm</a> | [3](https://support.schedmd.com/buglist.cgi?email3=deepujain%40gmail.com&emaillongdesc3=1&emailtype3=substring&list_id=418332&product=Slurm&query_format=advanced&resolution=---) | 3 | 0 |
-| **Total Contributions** | **31** | **23** | **0** |
+| **Total Contributions** | **26** | **18** | **0** |
 
-*Slurm requires a tracker login. Its figures are from December 7, 2026.*
+*Slurm requires a tracker login. Its three open submissions were last verified on
+December 7, 2026, and are counted separately from GitHub PRs.*
 
 ## Contributions without Warp Speed
 
 | Project | Contributions | Open | Merged | Merged % |
-|--------------|---------------|------|--------|----------|
+| --- | ---: | ---: | ---: | ---: |
 | <a href="https://github.com/apache/avro"><img src="https://apache.org/logos/res/avro/default.png" alt="Apache Avro logo" height="18"></a> <a href="https://github.com/apache/avro">Apache Avro</a> | [1](https://issues.apache.org/jira/browse/AVRO-1419) | 1 | 0 | 0.0% |
 | <a href="https://github.com/apache/druid"><img src="https://apache.org/logos/res/druid/default.png" alt="Apache Druid logo" height="18"></a> <a href="https://github.com/apache/druid">Apache Druid</a> | [1](https://github.com/apache/druid/pulls/deepujain) | 0 | 1 | 100.0% |
 | <a href="https://github.com/elastic/beats"><img src="https://avatars.githubusercontent.com/u/6764390?v=4" alt="Elastic logo" height="18"></a> <a href="https://github.com/elastic/beats">Elastic Beats</a> | [2](https://github.com/elastic/beats/pulls/deepujain) | 0 | 2 | 100.0% |
@@ -87,12 +87,10 @@ These projects have yet to land their first Warp Speed contribution.
 | <a href="https://github.com/NICTA/scoobi"><img src="https://avatars.githubusercontent.com/u/1151968?v=4" alt="Scoobi logo" height="18"></a> <a href="https://github.com/NICTA/scoobi">Scoobi</a> | [2](https://github.com/NICTA/scoobi/pulls/deepujain) | 0 | 0 | 0.0% |
 | **Total Contributions** | **15** | **1** | **6** | **40.0%** |
 
+*The Apache Avro and Apache Pig entries are historical Jira submissions.*
+
 ## Reusable Skill
 
-This repo also includes a reusable
-[OSS Contribution README skill](skills/oss-contribution-readme/SKILL.md) for
-creating README files like this one.
-
-Use it to build a polished OSS contribution showcase with verified GitHub PR
-counts, tracker patch submissions, official project logos, linked totals,
-featured contribution tables, and screenshot-friendly formatting.
+The [OSS Contribution README skill](skills/oss-contribution-readme/SKILL.md)
+explains how to verify PRs and patches, account for upstream merges, and build
+a contribution table with project logos and links.
