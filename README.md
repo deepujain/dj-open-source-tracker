@@ -1,24 +1,25 @@
-# ![Warp Speed Software Factory](assets/warp-speed-title.png)
+# Milo
 
-Warp Speed is a software factory that uses AI agents to take open-source
-contributions from issue to merge.
+Milo is an autonomous software factory powered by AI agents. I use it to
+contribute to open-source projects, from choosing an issue to getting a change merged.
 
-Triage and Research find issues and scope the work. Build implements the change,
-Review checks the code, and Testing compares behavior before and after.
-Shepherd monitors CI and reviewer feedback and starts Repair when needed.
-Recursive self-improvement (RSI) uses those outcomes to improve future runs.
+Triage and Research scope the work. Build writes the code, Review checks it,
+and Testing compares behavior before and after the change. Shepherd watches
+CI and reviewer feedback, then starts Repair when a PR needs work.
+Recursive self-improvement (RSI) uses recurring failures to improve future runs.
 
 ## Dashboard
 
-![Warp Speed dashboard in Monitor Only mode showing 75 open PRs, 358 total merges and 50 merges in the past month](assets/warp-speed-dashboard.png?v=faec9e45)
+![Milo dashboard showing 42 tracked projects, 359 overall merges and 48 merges across 16 projects in the past month](assets/milo-dashboard.png)
 
-*December 18, 2026. The dashboard shows 358 merges across the projects it tracks.
-The tables below also include [two Brev CLI merges](https://github.com/brevdev/brev-cli/pulls?q=is%3Apr+author%3Adeepujain+is%3Amerged).*
+*December 19, 2026. Milo recorded 72 PRs opened and 48 merged across 16 projects
+in the past month. The tracker includes [two Brev CLI merges](https://github.com/brevdev/brev-cli/pulls?q=is%3Apr+author%3Adeepujain+is%3Amerged)
+in addition to the 359 shown on the dashboard.*
 
-## Contributions with Warp Speed
+## Contributions with Milo
 
-As of December 18, 2026, **360 contributions have landed across 25 projects**.
-Across both Warp Speed tables, 75 GitHub PRs are open.
+As of December 19, 2026, **361 contributions have landed across 25 projects**.
+Across both Milo tables, **80 GitHub PRs are open**.
 
 | Project | Contributions | Open | Merged | Merged % |
 | --- | ---: | ---: | ---: | ---: |
@@ -42,14 +43,14 @@ Across both Warp Speed tables, 75 GitHub PRs are open.
 | <a href="https://github.com/openclaw/openclaw"><img src="https://raw.githubusercontent.com/openclaw/openclaw/main/ui/public/favicon.svg" alt="OpenClaw logo" height="18"></a> <a href="https://github.com/openclaw/openclaw">OpenClaw</a> | [45](https://github.com/openclaw/openclaw/pulls/deepujain) | 5 | 12 | 26.7% |
 | <a href="https://github.com/storytold/photocraft"><img src="https://avatars.githubusercontent.com/u/76897702?v=4" alt="PhotoCraft logo" height="18"></a> <a href="https://github.com/storytold/photocraft">PhotoCraft</a> | [5](https://github.com/storytold/photocraft/pulls/deepujain) | 0 | 4 | 80.0% |
 | <a href="https://github.com/pytorch/pytorch"><img src="https://raw.githubusercontent.com/pytorch/pytorch/main/docs/source/_static/img/pytorch-logo-flame.svg" alt="PyTorch logo" height="18"></a> <a href="https://github.com/pytorch/pytorch">PyTorch</a> | [42](https://github.com/pytorch/pytorch/pulls/deepujain) | 12 | 13 | 31.0% |
-| <a href="https://rea.tools"><img src="https://avatars.githubusercontent.com/u/76467478?v=4" alt="REA logo" height="18"></a> <a href="https://github.com/morluto/rea">REA</a> | [12](https://github.com/morluto/rea/pulls/deepujain) | 4 | 4 | 33.3% |
+| <a href="https://rea.tools"><img src="https://avatars.githubusercontent.com/u/76467478?v=4" alt="REA logo" height="18"></a> <a href="https://github.com/morluto/rea">REA</a> | [12](https://github.com/morluto/rea/pulls/deepujain) | 3 | 5 | 41.7% |
 | <a href="https://github.com/NVIDIA/SkillEvaluator"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA/SkillEvaluator">SkillEvaluator</a> | [7](https://github.com/NVIDIA/SkillEvaluator/pulls/deepujain) | 0 | 7 | 100.0% |
 | <a href="https://github.com/NVIDIA/SkillSpector"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a> | [36](https://github.com/NVIDIA/SkillSpector/pulls/deepujain) | 4 | 30 | 83.3% |
 | <a href="https://github.com/NVIDIA-NeMo/Switchyard"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA-NeMo/Switchyard">Switchyard</a> | [15](https://github.com/NVIDIA-NeMo/Switchyard/pulls/deepujain) | 4 | 6 | 40.0% |
 | <a href="https://github.com/meridianlabs-ai/ts-mono"><img src="https://avatars.githubusercontent.com/u/196480008?v=4" alt="Meridian Labs logo" height="18"></a> <a href="https://github.com/meridianlabs-ai/ts-mono">ts-mono</a> | [20](https://github.com/meridianlabs-ai/ts-mono/pulls/deepujain) | 0 | 16 | 80.0% |
-| **Total Contributions** | **647** | **60** | **360** | **55.6%** |
+| **Total Contributions** | **647** | **59** | **361** | **55.8%** |
 
-GitHub records 342 merged PRs. The other 18 landed through project-specific
+GitHub records 343 merged PRs. The other 18 landed through project-specific
 workflows, including 13 PyTorch PRs with the
 [`Merged` label](https://github.com/pytorch/pytorch/pulls?q=is%3Apr+author%3Adeepujain+is%3Aclosed+label%3AMerged),
 four [Apache Spark merges](https://github.com/apache/spark/pulls/deepujain)
@@ -58,23 +59,28 @@ confirmed by maintainers and
 
 ## Bootstrapping Projects
 
-These projects have yet to land their first Warp Speed contribution.
+I’m working toward my first accepted contribution to each of these projects.
 
 | Project | Contributions | Open | Merged |
 | --- | ---: | ---: | ---: |
 | <a href="https://github.com/NVIDIA-AI-Blueprints/deep-researcher-agent"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA-AI-Blueprints/deep-researcher-agent">Deep Researcher Agent (AIQ)</a> | [3](https://github.com/NVIDIA-AI-Blueprints/deep-researcher-agent/pulls/deepujain) | 1 | 0 |
+| <a href="https://github.com/ai-dynamo/grove"><img src="https://avatars.githubusercontent.com/u/201626793?v=4" alt="ai-dynamo logo" height="18"></a> <a href="https://github.com/ai-dynamo/grove">Grove</a> | [1](https://github.com/ai-dynamo/grove/pulls/deepujain) | 1 | 0 |
+| <a href="https://github.com/kai-scheduler/KAI-Scheduler"><img src="https://avatars.githubusercontent.com/u/263359973?v=4" alt="kai-scheduler logo" height="18"></a> <a href="https://github.com/kai-scheduler/KAI-Scheduler">KAI Scheduler</a> | [1](https://github.com/kai-scheduler/KAI-Scheduler/pulls/deepujain) | 1 | 0 |
 | <a href="https://github.com/kubernetes/kubernetes"><img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.png" alt="Kubernetes logo" height="18"></a> <a href="https://github.com/kubernetes/kubernetes">Kubernetes</a> | [3](https://github.com/kubernetes/kubernetes/pulls/deepujain) | 2 | 0 |
 | <a href="https://github.com/BerriAI/litellm"><img src="https://avatars.githubusercontent.com/u/121462774?v=4" alt="LiteLLM logo" height="18"></a> <a href="https://github.com/BerriAI/litellm">LiteLLM</a> | [6](https://github.com/BerriAI/litellm/pulls/deepujain) | 5 | 0 |
+| <a href="https://github.com/dsx-ai-factory/model-streamer"><img src="https://avatars.githubusercontent.com/u/311157577?v=4" alt="dsx-ai-factory logo" height="18"></a> <a href="https://github.com/dsx-ai-factory/model-streamer">Model Streamer</a> | [1](https://github.com/dsx-ai-factory/model-streamer/pulls/deepujain) | 1 | 0 |
 | <a href="https://github.com/NVIDIA-NeMo/Speech"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA-NeMo/Speech">NeMo Speech</a> | [2](https://github.com/NVIDIA-NeMo/Speech/pulls/deepujain) | 2 | 0 |
+| <a href="https://github.com/dsx-ai-factory/run-ai"><img src="https://avatars.githubusercontent.com/u/311157577?v=4" alt="dsx-ai-factory logo" height="18"></a> <a href="https://github.com/dsx-ai-factory/run-ai">NVIDIA Run:ai</a> | [1](https://github.com/dsx-ai-factory/run-ai/pulls/deepujain) | 1 | 0 |
 | <a href="https://github.com/ai-openshell/openshell"><img src="https://raw.githubusercontent.com/ai-openshell/openshell/main/docs/brand/assets/favicon.svg" alt="OpenShell logo" height="18"></a> <a href="https://github.com/ai-openshell/openshell">OpenShell</a> | [6](https://github.com/ai-openshell/openshell/pulls/deepujain) | 5 | 0 |
 | <a href="https://github.com/pydantic/pydantic-ai"><img src="https://avatars.githubusercontent.com/u/110818415?v=4" alt="Pydantic logo" height="18"></a> <a href="https://github.com/pydantic/pydantic-ai">Pydantic AI</a> | [3](https://github.com/pydantic/pydantic-ai/pulls/deepujain) | 0 | 0 |
 | <a href="https://www.schedmd.com/"><img src="https://raw.githubusercontent.com/SchedMD/slurm/master/doc/html/slurm_logo.png" alt="Slurm logo" height="18"></a> <a href="https://www.schedmd.com/">Slurm</a> | [3](https://support.schedmd.com/buglist.cgi?email3=deepujain%40gmail.com&emaillongdesc3=1&emailtype3=substring&list_id=418332&product=Slurm&query_format=advanced&resolution=---) | 3 | 0 |
-| **Total Contributions** | **26** | **18** | **0** |
+| <a href="https://github.com/ai-dynamo/snapshot"><img src="https://avatars.githubusercontent.com/u/201626793?v=4" alt="ai-dynamo logo" height="18"></a> <a href="https://github.com/ai-dynamo/snapshot">Snapshot</a> | [2](https://github.com/ai-dynamo/snapshot/pulls/deepujain) | 2 | 0 |
+| **Total Contributions** | **32** | **24** | **0** |
 
 *Slurm requires a tracker login. Its three open submissions were last verified on
 December 7, 2026, and are counted separately from GitHub PRs.*
 
-## Contributions without Warp Speed
+## Contributions without Milo
 
 | Project | Contributions | Open | Merged | Merged % |
 | --- | ---: | ---: | ---: | ---: |
