@@ -12,11 +12,11 @@ Recursive self-improvement (RSI) uses recurring failures to improve future runs.
 
 ![Milo dashboard snapshot from December 29, 2026](assets/milo-dashboard.png)
 
-*The dashboard image is a December 29, 2026 snapshot. It showed 42 projects and 373 merges overall; two Brev CLI merges were tracked separately, for 375 merged in the table below. The contribution tables are updated through December 29, 2026.*
+*The dashboard image is a December 29, 2026 snapshot. It showed 42 projects and 373 merges overall; two Brev CLI merges were tracked separately. The contribution tables below are updated through December 30, 2026.*
 
 ## Contributions with Milo
 
-As of December 29, 2026, **375 contributions have merged across 29 Milo-tracked
+As of December 30, 2026, **376 contributions have merged across 29 Milo-tracked
 projects**. The first table lists projects with at least one merged contribution.
 The **Additional Projects** table lists projects with zero merged contributions.
 Across the Milo tables, **81 GitHub PRs are open**, plus three open Slurm tracker
@@ -50,12 +50,12 @@ submissions.
 | <a href="https://github.com/NVIDIA-NeMo/Switchyard"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA-NeMo/Switchyard">Switchyard</a> | [15](https://github.com/NVIDIA-NeMo/Switchyard/pulls/deepujain) | 4 | 6 | 40.0% |
 | <a href="https://github.com/meridianlabs-ai/ts-mono"><img src="https://avatars.githubusercontent.com/u/196480008?v=4" alt="Meridian Labs logo" height="18"></a> <a href="https://github.com/meridianlabs-ai/ts-mono">ts-mono</a> | [20](https://github.com/meridianlabs-ai/ts-mono/pulls/deepujain) | 0 | 16 | 80.0% |
 | <a href="https://github.com/ai-dynamo/grove"><img src="https://avatars.githubusercontent.com/u/201626793?v=4" alt="ai-dynamo logo" height="18"></a> <a href="https://github.com/ai-dynamo/grove">Grove</a> | [6](https://github.com/ai-dynamo/grove/pulls/deepujain) | 1 | 5 | 83.3% |
-| <a href="https://github.com/dsx-ai-factory/model-streamer"><img src="https://avatars.githubusercontent.com/u/311157577?v=4" alt="dsx-ai-factory logo" height="18"></a> <a href="https://github.com/dsx-ai-factory/model-streamer">Model Streamer</a> | [5](https://github.com/dsx-ai-factory/model-streamer/pulls/deepujain) | 4 | 1 | 20.0% |
-| <a href="https://github.com/dsx-ai-factory/workload-map"><img src="https://avatars.githubusercontent.com/u/311157577?v=4" alt="dsx-ai-factory logo" height="18"></a> <a href="https://github.com/dsx-ai-factory/workload-map">Workload Map</a> | [6](https://github.com/dsx-ai-factory/workload-map/pulls/deepujain) | 1 | 4 | 66.7% |
+| <a href="https://github.com/dsx-ai-factory/model-streamer"><img src="https://avatars.githubusercontent.com/u/311157577?v=4" alt="dsx-ai-factory logo" height="18"></a> <a href="https://github.com/dsx-ai-factory/model-streamer">Model Streamer</a> | [6](https://github.com/dsx-ai-factory/model-streamer/pulls/deepujain) | 4 | 2 | 33.3% |
+| <a href="https://github.com/dsx-ai-factory/workload-map"><img src="https://avatars.githubusercontent.com/u/311157577?v=4" alt="dsx-ai-factory logo" height="18"></a> <a href="https://github.com/dsx-ai-factory/workload-map">Workload Map</a> | [6](https://github.com/dsx-ai-factory/workload-map/pulls/deepujain) | 2 | 4 | 66.7% |
 | <a href="https://github.com/ai-dynamo/snapshot"><img src="https://avatars.githubusercontent.com/u/201626793?v=4" alt="ai-dynamo logo" height="18"></a> <a href="https://github.com/ai-dynamo/snapshot">Snapshot</a> | [3](https://github.com/ai-dynamo/snapshot/pulls/deepujain) | 2 | 1 | 33.3% |
-| **Total Contributions** | **667** | **62** | **375** | **56.2%** |
+| **Total Contributions** | **668** | **63** | **376** | **56.3%** |
 
-GitHub records 357 merged PRs. The other 18 landed through project-specific
+GitHub records 358 merged PRs. The other 18 landed through project-specific
 workflows, including 13 PyTorch PRs with the
 [`Merged` label](https://github.com/pytorch/pytorch/pulls?q=is%3Apr+author%3Adeepujain+is%3Aclosed+label%3AMerged),
 four [Apache Spark merges](https://github.com/apache/spark/pulls/deepujain)
@@ -73,15 +73,15 @@ These projects have contributions in progress but do not yet have a merged contr
 | <a href="https://github.com/kubernetes/kubernetes"><img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.png" alt="Kubernetes logo" height="18"></a> <a href="https://github.com/kubernetes/kubernetes">Kubernetes</a> | [3](https://github.com/kubernetes/kubernetes/pulls/deepujain) | 2 | 0 |
 | <a href="https://github.com/BerriAI/litellm"><img src="https://avatars.githubusercontent.com/u/121462774?v=4" alt="LiteLLM logo" height="18"></a> <a href="https://github.com/BerriAI/litellm">LiteLLM</a> | [6](https://github.com/BerriAI/litellm/pulls/deepujain) | 5 | 0 |
 | <a href="https://github.com/NVIDIA-NeMo/Speech"><img src="https://avatars.githubusercontent.com/u/1728152?v=4" alt="NVIDIA logo" height="18"></a> <a href="https://github.com/NVIDIA-NeMo/Speech">NeMo Speech</a> | [2](https://github.com/NVIDIA-NeMo/Speech/pulls/deepujain) | 2 | 0 |
-| <a href="https://github.com/dsx-ai-factory/run-ai"><img src="https://avatars.githubusercontent.com/u/311157577?v=4" alt="dsx-ai-factory logo" height="18"></a> <a href="https://github.com/dsx-ai-factory/run-ai">NVIDIA Run:ai</a> | [1](https://github.com/dsx-ai-factory/run-ai/pulls/deepujain) | 1 | 0 |
+| <a href="https://github.com/dsx-ai-factory/run-ai"><img src="https://avatars.githubusercontent.com/u/311157577?v=4" alt="dsx-ai-factory logo" height="18"></a> <a href="https://github.com/dsx-ai-factory/run-ai">NVIDIA Run:ai</a> | [1](https://github.com/dsx-ai-factory/run-ai/pulls/deepujain) | 0 | 0 |
 | <a href="https://github.com/ai-openshell/openshell"><img src="https://raw.githubusercontent.com/ai-openshell/openshell/main/docs/brand/assets/favicon.svg" alt="OpenShell logo" height="18"></a> <a href="https://github.com/ai-openshell/openshell">OpenShell</a> | [6](https://github.com/ai-openshell/openshell/pulls/deepujain) | 4 | 0 |
 | <a href="https://github.com/pydantic/pydantic-ai"><img src="https://avatars.githubusercontent.com/u/110818415?v=4" alt="Pydantic logo" height="18"></a> <a href="https://github.com/pydantic/pydantic-ai">Pydantic AI</a> | [3](https://github.com/pydantic/pydantic-ai/pulls/deepujain) | 0 | 0 |
 | <a href="https://www.schedmd.com/"><img src="https://raw.githubusercontent.com/SchedMD/slurm/master/doc/html/slurm_logo.png" alt="Slurm logo" height="18"></a> <a href="https://www.schedmd.com/">Slurm</a> | [3](https://support.schedmd.com/buglist.cgi?email3=deepujain%40gmail.com&emaillongdesc3=1&emailtype3=substring&list_id=418332&product=Slurm&query_format=advanced&resolution=---) | 3 | 0 |
-| **Total Contributions** | **31** | **22** | **0** |
+| **Total Contributions** | **31** | **21** | **0** |
 
 *Slurm requires a tracker login. Its three open submissions were last verified on
 December 7, 2026, and are counted separately from GitHub PRs. This status was carried
-forward in the December 29 totals; it was not re-verified on that date.*
+forward in the December 30 totals; it was not re-verified on that date.*
 
 ## Contributions without Milo
 
@@ -108,6 +108,6 @@ a contribution table with project logos and links.
 
 ## Overall totals
 
-Across all three sections, the tracker lists **718 contributions across 47 projects**:
-**385 merged**, **85 open**, and the remainder closed without merging. The open total
+Across all three sections, the tracker lists **719 contributions across 47 projects**:
+**386 merged**, **85 open**, and the remainder closed without merging. The open total
 includes 81 GitHub PRs, three Slurm tracker submissions, and one historical Jira item.
